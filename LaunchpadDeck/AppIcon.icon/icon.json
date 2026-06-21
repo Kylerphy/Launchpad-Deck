@@ -1,0 +1,110 @@
+{
+  "fill" : "system-light",
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "soft-light",
+          "fill" : {
+            "linear-gradient" : [
+              "display-p3:0.86223,0.44410,1.00000,1.00000",
+              "display-p3:0.21673,0.95920,0.96783,1.00000"
+            ],
+            "orientation" : {
+              "start" : {
+                "x" : 0.5,
+                "y" : 0
+              },
+              "stop" : {
+                "x" : 0.5,
+                "y" : 0.7
+              }
+            }
+          },
+          "image-name" : "pencil-svgrepo-com.svg",
+          "name" : "pencil-svgrepo-com",
+          "opacity" : 1,
+          "position" : {
+            "scale" : 0.85,
+            "translation-in-points" : [
+              -176.5689409554641,
+              0.0002343184144137922
+            ]
+          }
+        },
+        {
+          "blend-mode" : "soft-light",
+          "fill" : {
+            "linear-gradient" : [
+              "display-p3:0.86223,0.44410,1.00000,1.00000",
+              "display-p3:0.21673,0.95920,0.96783,1.00000"
+            ],
+            "orientation" : {
+              "start" : {
+                "x" : 0.13848304375080273,
+                "y" : -0.6073347654465518
+              },
+              "stop" : {
+                "x" : 0.823751009908481,
+                "y" : 1
+              }
+            }
+          },
+          "image-name" : "sezione1.svg",
+          "name" : "sezione1",
+          "opacity" : 1,
+          "position" : {
+            "scale" : 0.21,
+            "translation-in-points" : [
+              154.20908999999995,
+              174.9877305885143
+            ]
+          }
+        },
+        {
+          "blend-mode" : "soft-light",
+          "fill" : {
+            "linear-gradient" : [
+              "display-p3:0.86223,0.44410,1.00000,1.00000",
+              "display-p3:0.21673,0.95920,0.96783,1.00000"
+            ],
+            "orientation" : {
+              "start" : {
+                "x" : 0.7991864583850123,
+                "y" : 0.2889295125543593
+              },
+              "stop" : {
+                "x" : 1.1281707552793396,
+                "y" : 1.2535887297374138
+              }
+            }
+          },
+          "image-name" : "sezione1.svg",
+          "name" : "sezione1",
+          "opacity" : 1,
+          "position" : {
+            "scale" : 0.21,
+            "translation-in-points" : [
+              154.20908999999995,
+              -185.2715556815856
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
